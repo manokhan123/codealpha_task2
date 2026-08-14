@@ -188,12 +188,13 @@ section .title::after {
     display: flex;
     background: url("images/Bannar1.png") no-repeat center;
     height: 110vh;
-    background: url("images/Gemini_Generated_Image_4zv5904zv5904zv5.png") no-repeat center;
+    background: url("images/WhatsApp\ Image\ 2026-08-13\ at\ 9.59.36\ PM.jpeg") no-repeat center;
+  
     color: #fff;
     min-height: 500px;
     background-size: cover;
     background-attachment: fixed;
-    background-position: left;
+    /* background-position: left; */
     font-family: 'Ubuntu', sans-serif;
 }
 
